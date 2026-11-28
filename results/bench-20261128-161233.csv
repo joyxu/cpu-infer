@@ -1,0 +1,36 @@
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       1 |           pp512 |         25.64 ± 0.01 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       1 |           tg128 |         22.77 ± 0.01 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       2 |           pp512 |         50.68 ± 0.01 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       2 |           tg128 |         42.17 ± 0.04 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       4 |           pp512 |        100.77 ± 0.03 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       4 |           tg128 |         79.49 ± 0.07 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       8 |           pp512 |        186.32 ± 1.54 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |       8 |           tg128 |        130.46 ± 4.67 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      16 |           pp512 |        356.85 ± 1.56 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      16 |           tg128 |        167.81 ± 2.64 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      32 |           pp512 |        712.69 ± 1.11 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      32 |           tg128 |        212.75 ± 0.63 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      64 |           pp512 |        975.15 ± 8.54 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      64 |           tg128 |        194.30 ± 1.54 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      96 |           pp512 |       970.47 ± 18.80 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |      96 |           tg128 |        185.54 ± 3.97 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     128 |           pp512 |      1164.22 ± 59.75 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     128 |           tg128 |        144.72 ± 3.03 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     192 |           pp512 |      1238.40 ± 38.69 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     192 |           tg128 |        124.19 ± 1.28 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     384 |           pp512 |       655.24 ± 16.13 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     384 |           tg128 |          2.58 ± 0.02 |
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen2 1B F16                   |   1.17 GiB |   630.17 M | CPU        |     192 |           pp512 |       719.66 ± 23.64 |
+| qwen2 1B F16                   |   1.17 GiB |   630.17 M | CPU        |     192 |           tg128 |         66.57 ± 0.64 |
+| qwen2 1B Q8_0                  | 638.74 MiB |   630.17 M | CPU        |     192 |           pp512 |      1991.17 ± 50.76 |
+| qwen2 1B Q8_0                  | 638.74 MiB |   630.17 M | CPU        |     192 |           tg128 |         94.08 ± 0.62 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     192 |           pp512 |      1458.22 ± 28.28 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     192 |           tg128 |        113.11 ± 0.69 |
+| model                          |       size |     params | backend    | threads |            test |                  t/s |
+| ------------------------------ | ---------: | ---------: | ---------- | ------: | --------------: | -------------------: |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     192 |          pp2048 |       618.83 ± 16.72 |
+| qwen2 1B Q4_K - Medium         | 462.96 MiB |   630.17 M | CPU        |     192 |           tg256 |        105.46 ± 5.30 |
